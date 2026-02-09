@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lorain's Portfolio</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+    background: #ffe6f0;
+}
+
+/* Header flex: Name + Picture */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header h1 {
+    color: #d63384;
+    margin: 0;
+}
+
+.header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #d63384;
+    object-fit: cover;
+    margin-top: 10px;
+}
+
+/* Name + Grade */
+.header p {
+    color: #d63384;
+    margin: 5px 0 0 0;
+}
+
+/* Headings */
+h2, h3 {
+    color: #d63384;
+}
+
+/* Navigation */
+nav a {
+    text-decoration: none;
+    color: #d63384;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+ul li img {
+    margin-right: 10px;
+    width: 40px;
+    height: 40px;
+}
+
+@media screen and (max-width:600px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+    ul li {
+        flex-direction: row;
+    }
+    ul li img {
+        width: 35px;
+        height: 35px;
+    }
+    /* Header stacking on mobile */
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .header img {
+        margin-top: 10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER: Name + Picture -->
+<div class="header">
+    <div>
+        <h1>Lorain Fernando Avellanosa</h1>
+        <p>Grade 11 ICT Student</p>
+    </div>
+    <img src="https://i.postimg.cc/t43dTHMB/KAPI-SF2602011315117237626.jpg" alt="Lorain Photo">
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">Home</a> |
+    <a href="#about">About</a> |
+    <a href="#projects">Projects</a> |
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome to my website(⁠ ⁠◜⁠‿⁠◝⁠ ⁠)⁠♡</h2>
+    <p>Learning HTML & Web Design</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am Lorain, a Grade 11 ICT student who enjoys coding and designing websites.</p>
+    
+    <h3>Education</h3>
+    <ul>
+        <li>Grade 11</li>
+        <li>Cieverose Academy</li>
+        <li>ICT Strand</li>
+    </ul>
+    
+    <h3>Skills</h3>
+    <ul>
+        <li>HTML</li>
+        <li>Basic Programming</li>
+        <li>Problem Solving</li>
+        <li>Teamwork</li>
+    </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Favorite Websites</h2>
+    <ul>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify"><a href="https://open.spotify.com" target="_blank">Spotify</a></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook"><a href="https://facebook.com" target="_blank">Facebook</a></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Facebook_Messenger_logo_2020.svg" alt="Messenger"><a href="https://messenger.com" target="_blank">Messenger</a></li>
+        <li><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Tiktok_icon.svg" alt="TikTok"><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:lorainavellanosa0@gmail.com">lorainavellanosa0@gmail.com</a></p>
+</section>
+
+</body>
+</html>
